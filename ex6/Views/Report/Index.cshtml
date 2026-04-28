@@ -1,0 +1,19 @@
+﻿@{
+    ViewBag.Title = "Student Report";
+}
+
+<h2>Enter Date Range</h2>
+
+<form method="post" action="/Report/GenerateReport">
+    <div>
+        <label for="fromDate">From Date:</label>
+        <input type="date" id="fromDate" name="fromDate" required />
+    </div>
+    <div style="margin-top: 10px;">
+        <label for="toDate">To Date:</label>
+        <input type="date" id="toDate" name="toDate" required />
+    </div>
+    <div style="margin-top: 15px;">
+        <button type="submit">Submit</button>
+    </div>
+</form>

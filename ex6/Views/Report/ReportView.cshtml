@@ -1,0 +1,23 @@
+﻿@model IEnumerable<ex6.Models.Student>
+
+@{
+    ViewBag.Title = "Student Report";
+}
+
+<h2>Student Report</h2>
+
+<table border="1">
+    <thead>
+        <tr><th>ID</th><th>Name</th><th>Birth Date</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Id</td>
+                <td>@student.Name</td>
+                <td>@student.BirthDate.ToString("dd/MM/yyyy")</td>
+            </tr>
+        }
+    </tbody>
+</table>
